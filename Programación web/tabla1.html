@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title> Tabla 1 </title>
+<style>
+    table {
+        width: 20%;
+        border-collapse: collapse;
+    }
+    th, td {
+        border: 1px solid black;
+        padding: 20px;
+        text-align: center;
+    }
+    th {
+    }
+    .centered {
+        text-align: center;
+    }
+        .red { background-color: red; }
+        .green { background-color: green; }
+        .black { background-color: black; color: white; }
+        .orange { background-color: orange; }
+        .purple { background-color: purple; color: white; }
+        .gray { background-color: gray; }
+        .pink { background-color: pink; }
+        .yellow { background-color: yellow; }
+        .highlight { background-color: yellow; }
+</style>
+<h2> Tabla 1 </h2>
+<table style ="width:10%">
+	<tr>
+		<th> A </th>
+		<th> B </th>
+		<th colspan="2"> C </th>
+	</tr>
+	<tr>
+		<td> D </td>
+		<td colspan="2" rowspan=" 2"> E </td>
+		<td> F </td>
+	</tr>
+	<tr>
+		<td> G </td>
+		<td> H </td>
+	</tr>
+	<tr>
+		<td colspan="2"> I </td>
+		<td> J </td>
+		<td> K </td>
+	</tr>
+</table>
+<br>
+<h2> Tabla 2 </h2>
+<table style ="width:10%">
+	<tr>
+		<th colspan="3"> A </th>
+		<th> B </th>
+	</tr>
+	<tr>
+		<td> C </td>
+		<td colspan="2"> D </td>
+		<td> E </td>
+	</tr>
+	<tr>
+		<td colspan="4"> F </td>
+	</tr>
+	<tr>
+		<td> G </td>
+		<td> H </td>
+		<td> I </td>
+		<td> J </td>
+	</tr>
+</table>
+<br>
+ <h2> Tabla 3 </h2>
+<table style ="width:10%">
+	<tr>
+		<th> A </th>
+		<th> B </th>
+        <th rowspan="3"> C </th>
+        <th> D </th>
+	</tr>
+	<tr>
+		<td rowspan=" 2"> E </td>
+		<td> F </td>
+		<td rowspan="3"> G </td>
+	</tr>
+	<tr>
+		<td> H </td>
+	</tr>
+	<tr>
+		<td> I </td>
+		<td> J </td>
+		<td> K </td>
+	</tr>
+</table>
+<br>
+<table>
+    <h2> Tabla 4 </h2>
+	<tr>
+		<td class="red"> cell </td>
+		<td class="green" colspan="2"> cell </td>
+        <td class="black" rowspan="2"> cell </td>
+	</tr>
+	<tr>
+		<td rowspan="2"> cell </td>
+		<td class="orange" colspan="2"> cell </td>
+	</tr>
+	<tr>
+        <td class="purple"> cell </td>
+        <td class="purple"> cell </td>
+        <td class="gray" rowspan="2"> cell </td>
+	</tr>
+    <tr>
+        <td class="pink" rowspan="2"> cell </td>
+        <td class="purple"> cell </td>
+        <td class="purple"> cell </td>
+	</tr>
+    <tr>
+		<td class="yellow" colspan="3"> cell </td>
+	</tr>
+</table>
+<br>
+<table>
+    <h2> Tabla 5 </h2>
+	<tr>
+		<td colspan="2"> </td>
+		<td colspan="3"><img src="imagenes tabla 5/mp3_pequeno_blanco.png" width="30"><img src="imagenes tabla 5/mp3_pequeno_negro.png" width="30"> MP3 mini </td>
+        <td colspan="2"><img src="imagenes tabla 5/mp3_grande_blanco.png" width="55"><img src="imagenes tabla 5/mp3_grande_negro.png" width="55"> MP3 grande </td>
+	</tr>
+	<tr>
+		<td colspan=" 2"> capacidad de almacenamiento </td>
+		<td> 4GB (1.000 canciones) </td>
+        <td> 8GB (2.000 canciones)</td>
+        <td> 16GB (4.000 canciones)</td>
+        <td> 30GB (7.500 canciones)</td>
+        <td> 80GB (20.000 canciones)</td>
+	</tr>
+	<tr>
+		<td colspan="2"> colores </td>
+        <td><img src="imagenes tabla 5/color_blanco.png" width="20"></td>
+        <td><img src="imagenes tabla 5/color_negro.png" width="20"><img src="imagenes tabla 5/color_verde.png" width="20"><img src="imagenes tabla 5/color_azul.png" width="20"><img src="imagenes tabla 5/color_rosa.png" width="20"></td>
+        <td><img src="imagenes tabla 5/color_negro.png" width="20"></td>
+        <td colspan="2"><img src="imagenes tabla 5/color_blanco.png" width="18"><img src="imagenes tabla 5/color_negro.png" width="20"></td>
+	</tr>
+	<tr>
+		<td colspan="2"> PANTALLA </td>
+		<td colspan="3"> LCD de 3 cm (diagonal) con retroiluminacion </td>
+		<td colspan="2"> LCD de 6 cm (diagonal) con retroiluminacion</td>
+	</tr>
+    <tr>
+		<td colspan="2" rowspan="2"> tiempo de carga </td>
+		<td colspan="3" rowspan="2"> unas 3 horas </td>
+		<td colspan="2"> unas 4 horas </td>
+	</tr>
+    <tr>
+		<td colspan="2"> unas 2 horas  para alcanzar el 80% de la capacidad </td>
+	</tr>
+</table>
+<br>
+<table style = "border-collapse: separate">
+    <h2> Tabla 6 </h2>
+	<tr>
+		<td colspan="3"></td>
+		<td colspan="3"></td>
+        <td colspan="6"></td>
+	</tr>
+	<tr>
+		<td colspan="3"></td>
+		<td colspan="6"></td>
+        <td colspan="3" rowspan="2"></td>
+	</tr>
+	<tr>
+        <td colspan="3" rowspan="3"></td>
+        <td colspan="3"></td>
+        <td colspan="3"></td>
+	</tr>
+    <tr>
+        <td colspan="9"></td>
+	</tr>
+    <tr>
+		<td colspan="9"></td>
+	</tr>
+</table>
+<br>
+<h2> Tabla 7 </h2>
+<table style = "border-collapse: separate">
+	<tr>
+		<td rowspan="2"></td>
+		<td colspan="5" rowspan="2"></td>
+        <td class="highlight"></td>
+        <td class="highlight"></td>
+        <td class="highlight"></td>
+	</tr>
+	<tr>
+		<td class="highlight"></td>
+        <td class="highlight"></td>
+        <td class="highlight"></td>
+	</tr>
+	<tr>
+        <td></td>
+        <td class="highlight"></td>
+        <td class="highlight"></td>
+        <td class="highlight"></td>
+        <td class="highlight"></td>
+        <td class="highlight"></td>  
+        <td colspan="3"></td>
+	</tr>
+    <tr>
+        <td rowspan="2"></td>
+        <td colspan="2" class="highlight"></td>
+        <td colspan="3" class="highlight"></td>
+        <td colspan="3" rowspan="2"></td>
+	</tr>
+    <tr>
+		<td colspan="2" class="highlight"></td>
+        <td colspan="3" class="highlight"></td>
+	</tr>
+</table>
+</head>
+</html>

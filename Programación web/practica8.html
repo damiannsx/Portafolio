@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <title>Galeria de Imagenes</title>
+    <style>
+        body {
+            text-align: center;
+        }
+
+        .galeria {
+            width: 25%;
+            margin: auto; 
+            overflow: hidden; 
+        }
+
+        .img-box {
+            float: left; 
+            width: calc(33% - 10px); 
+            margin: 5px; 
+        }
+
+        .img-box img {
+              &:hover {border: 2px solid red; }  
+              border: black 2px solid;
+              float: left;
+              width: 125px;
+              height: 125px;
+              margin: 12px;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <div class="galeria">
+        <div class="img-box"><img src="imagenes practica 8/download.jpg" alt="Imagen 1"></div>
+        <div class="img-box"><img src="imagenes practica 8/download - copia.jpg" alt="Imagen 2"></div>
+        <div class="img-box"><img src="imagenes practica 8/download - copia (2).jpg" alt="Imagen 3"></div>
+        <div class="img-box"><img src="imagenes practica 8/download - copia (3).jpg" alt="Imagen 4"></div>
+        <div class="img-box"><img src="imagenes practica 8/download - copia (4).jpg" alt="Imagen 5"></div>
+        <div class="img-box"><img src="imagenes practica 8/download - copia (5).jpg" alt="Imagen 6"></div>
+        <div class="img-box"><img src="imagenes practica 8/download - copia (6).jpg" alt="Imagen 7"></div>
+        <div class="img-box"><img src="imagenes practica 8/download - copia (7).jpg" alt="Imagen 8"></div>
+        <div class="img-box"><img src="imagenes practica 8/download - copia (8).jpg" alt="Imagen 9"></div>
+    </div>
+</body>
+</html>

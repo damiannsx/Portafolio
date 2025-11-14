@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<head>
+    <title>Casa</title>
+    <style>
+        .casa {
+            width: 200px;
+            margin: 50px auto;
+            text-align: center;
+        }
+        .techo {
+            width: 220px;
+            height: 50px;
+            background-color: red;
+            border: 5px solid black;
+        }
+        .cuerpo {
+            width: 220px;
+            height: 180px;
+            background-color: grey;
+            position: relative;
+            border: 5px solid black;
+        }
+        .ventana {
+            width: 40px;
+            height: 40px;
+            background-color: blue;
+            position: absolute;
+            border: 2px solid black;
+        }
+        .ventana.uno {
+            top: 40px;
+            left: 20px;
+        }
+        .ventana.dos {
+            top: 80px;
+            right: 20px;
+        }
+        .puerta {
+            width: 60px;
+            height: 80px;
+            background-color: red;
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="casa">
+    	<div class="techo"></div>
+        <div class="cuerpo">
+            <div class="ventana uno"></div>
+            <div class="ventana dos"></div>
+            <div class="puerta"><strong>120</strong></div>
+        </div>
+</body>
+</html>
